@@ -26,7 +26,7 @@ for example `cd "C:\Program Files\MongoDB\Server\5.0\bin"`
 * In the command prompt enter the following command <br/>
 `mongod.exe --replSet rs0 --dbpath="C:\Program Files\MongoDB\Server\5.0\data"` <br/>
 (the --dbpath flag is optional, this is where the database files will be saved)
-* Keep this command prompt running in the background
+* **Keep this command prompt running in the background**
 
 ### Create Replica Set
 * Using File Explorer, open the application called: "mongo.exe"
