@@ -3,6 +3,7 @@ The GIFs below show our project's Cypress E2E Tests.
 
 ## Login
 ---
+[[cypress/videos/end-to-end/user/login.user.js.mp4]]
 ![Login to page](https://github.com/Pyxsys/ttg-healthcheck/cypress/videos/end-to-end/user/login.user.js.mp4)
 
 ## Logout
