@@ -1,5 +1,5 @@
 # Acceptance Test GIFs
-The GIFs below show our project's Cypress E2E Tests.
+The videos below show our project's Cypress E2E Tests. At the moment they are mp4 format and must be downloaded to view.
 
 ## Login
 ---
@@ -7,16 +7,16 @@ The GIFs below show our project's Cypress E2E Tests.
 
 ## Logout
 ---
-![Logout of the page](cypress/videos/end-to-end/user/logout.user.js.mp4)
+![Logout of the page](https://github.com/Pyxsys/ttg-healthcheck/blob/main/cypress/videos/end-to-end/user/logout.user.js.mp4)
 
 ## Register
 ---
-![Register a new account](cypress/videos/end-to-end/user/signup.user.js.mp4)
+![Register a new account](https://github.com/Pyxsys/ttg-healthcheck/blob/main/cypress/videos/end-to-end/user/signup.user.js.mp4)
 
 ## Devices Table
 ---
-![Viewing the Devices Table page](cypress/videos/front-end/devicesPage.page.js.mp4)
+![Viewing the Devices Table page](https://github.com/Pyxsys/ttg-healthcheck/blob/main/cypress/videos/front-end/devicesPage.page.js.mp4)
 
 ## Device's Details
 ---
-![Viewing the details for a device](cypress/videos/front-end/deviceDetailPage.page.js.mp4)
+![Viewing the details for a device](https://github.com/Pyxsys/ttg-healthcheck/blob/main/cypress/videos/front-end/deviceDetailPage.page.js.mp4)
