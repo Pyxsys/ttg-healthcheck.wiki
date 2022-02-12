@@ -27,7 +27,7 @@
 - **Presentation to the Instructor**
   - (punctuality, content coverage as requested, preparation for delivering the presentation, coordination among multiple presenters, presentation skills, addressing comments/questions): 4 points
 
-***
+
 # Marking for Release #2
 
 - **Agile Planning [2/2 points]**
