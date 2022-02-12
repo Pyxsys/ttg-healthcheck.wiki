@@ -27,6 +27,8 @@
 - **Presentation to the Instructor**
   - (punctuality, content coverage as requested, preparation for delivering the presentation, coordination among multiple presenters, presentation skills, addressing comments/questions): 4 points
 
+***
+
 - **Agile Planning [2/2 points]**
   - You had 3 very well planned and executed sprints, with very few incomplete users stories pushed to the next sprint.
 
